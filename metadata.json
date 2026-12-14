@@ -1,0 +1,6 @@
+{
+  "name": "HistoLab Atlas",
+  "description": "Plataforma de histología integrada con Google Drive para auditar Hitos 2-5, extraer figuras de libros por cuadrangulación y explorar placas en un microscopio virtual 4x/10x/40x con resaltado por color.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
